@@ -6,7 +6,7 @@ Each concrete service has an **Id** (e.g. `yt`, `sc`) and optional **Base** (oft
 
 ---
 
-## Built-in providers (Just examples)
+## Built-in providers (For reference only; subject to change)
 
 | Id (typical) | Name | Notes |
 |--------------|------|--------|
